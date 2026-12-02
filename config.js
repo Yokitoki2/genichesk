@@ -10,7 +10,7 @@
    ===================================================================== */
 
 const LINKS = {
-    "kaifalife.online":    ["https://t.me/kayfas_bot", "https://kaifmenu.online/", "https://t.me/KAIFAMlX"],
+    "kaifalife.online":    ["https://t.me/mixxxkfbot", "https://kaifmenu.online/", "https://t.me/KAIFAMlX"],
 
     // Ссылки по умолчанию (если домена нет в списке)
     "default":             ["https://t.me/kaif_food_bot", "https://t.me/kaif_food_menu", "https://t.me/kaif_food_help"]
